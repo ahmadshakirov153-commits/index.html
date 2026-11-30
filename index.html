@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<HTML lang="ru">
+<HEAD>
+    <TITLE>Презентация</TITLE>
+    <style>
+        body {
+            background-image: url('https://s.fotora.ru/333ff4dbb7bf4c39.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        h2, p {
+            color: white;
+            text-shadow: 1px 1px 2px black;
+        }
+
+        p.title {
+            text-align: center;
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-top: 30px;
+        }
+
+        /* ===== Анимация "как флаг" ===== */
+        @keyframes flagWave {
+            0% {
+                transform: perspective(800px) rotateY(0deg) skewY(0deg) scale(1);
+            }
+            25% {
+                transform: perspective(800px) rotateY(6deg) skewY(-1.5deg) scale(1.01);
+            }
+            50% {
+                transform: perspective(800px) rotateY(0deg) skewY(0deg) scale(1);
+            }
+            75% {
+                transform: perspective(800px) rotateY(-6deg) skewY(1.5deg) scale(1.01);
+            }
+            100% {
+                transform: perspective(800px) rotateY(0deg) skewY(0deg) scale(1);
+            }
+        }
+
+        /* Дополнительное лёгкое "дыхание" тени, чтобы усилить эффект ткани */
+        @keyframes flagShadow {
+            0%, 100% { box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+            50%      { box-shadow: 0 8px 18px rgba(0,0,0,0.7); }
+        }
+
+        .right-img, .left-img {
+            border-radius: 8px;
+            animation: flagWave 4s ease-in-out infinite,
+                       flagShadow 4s ease-in-out infinite;
+            transform-origin: left center; /* "полотнище" крепится слева, как флаг на древке */
+            will-change: transform;
+        }
+
+        /* Картинки справа */
+        .right-img {
+            float: right;
+            margin: 0 0 15px 20px;
+            max-width: 40%;
+            height: auto;
+        }
+
+        /* Картинки слева */
+        .left-img {
+            float: left;
+            margin: 0 20px 15px 0;
+            max-width: 40%;
+            height: auto;
+            transform-origin: left center;
+        }
+
+        /* Чтобы блоки не наезжали друг на друга */
+        .slide {
+            overflow: hidden;
+            margin-bottom: 40px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.35);
+            border-radius: 10px;
+        }
+
+        .slide h2 {
+            margin: 8px 0;
+            font-weight: normal;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Слайд 1 -->
+    <div class="slide">
+        <p class="title">Что такое мультимедиа проект?</p>
+        <img src="https://s.fotora.ru/c638921d1d91269f.jpeg" alt="Мультимедиа" class="left-img">
+        <h2>Мультимедиа проект — это синергия текста, аудио, видео и графики для создания интерактивного опыта.</h2>
+        <h2>Его главная цель — вовлечь пользователя, информируя, обучая или развлекая его через нелинейное взаимодействие.</h2>
+    </div>
+
+    <!-- Слайд 2 -->
+    <div class="slide">
+        <p class="title">Анатомия мультимедиа: интерактивность, интеграция, нелинейность</p>
+        <img src="https://s.fotora.ru/f802025a3fe743d6.jpeg" class="left-img">
+        <h2>Интерактивность: пользователь активно влияет на ход контента, а не пассивно его потребляет.</h2>
+        <h2>Интеграция: синергия текста, звука и видео создает единое смысловое пространство.</h2>
+        <h2>Нелинейность: свобода навигации позволяет выстраивать индивидуальный путь.</h2>
+    </div>
+
+    <!-- Слайд 3 -->
+    <div class="slide">
+        <p class="title">От искры к концепции</p>
+        <img src="https://s.fotora.ru/b8c83f7fa2bb5946.png" alt="Применение" class="left-img">
+        <h2>Метафора задаёт смысловой каркас проекта: определите одно ядро, которое выдержит масштабирование на все носители.</h2>
+        <h2>Текстуры — это фактура истории: соберите библиотеку звуков, съёмок и графики с едиными параметрами качества.</h2>
+        <h2>Мудборд фиксирует правила игры: цвет, свет, типографика, движение и звук, чтобы команда говорила на одном визуальном языке.</h2>
+    </div>
+
+    <!-- Слайд 4 -->
+    <div class="slide">
+        <p class="title">Сборка мира: производство</p>
+        <img src="https://s.fotora.ru/4bf23cc2bc42caf2.jpeg" alt="Классификация" class="right-img">
+        <h2>На этапе производства звук, изображение и код объединяются в единую систему.</h2>
+        <h2>Интерактивные слои формируют вовлечение, а ритм и темп задают восприятие.</h2>
+        <h2>Итог — цельный, управляемый опыт.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Этап 1: Разработка концепции — фундамент проекта</p>
+        <img src="https://s.fotora.ru/04f2c98050c4d619.png" class="left-img">
+        <h2>На этом этапе определяются цели, аудитория и ключевое сообщение.</h2>
+        <h2>Формируется основная идея, пишется сценарий и создается структура проекта.</h2>
+        <h2>Четкая концепция служит техническим заданием для всей команды.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Этап 2: Проектирование и дизайн: архитектура будущего опыта</p>
+        <img src="https://s.fotora.ru/6bf993d173fa6be2.jpeg" class="right-img">
+        <h2>На этом этапе создаётся архитектура проекта и интерфейс пользователя.</h2>
+        <h2>Разрабатывается визуальный стиль и раскадровки.</h2>
+        <h2>Планируется навигационная логика для интуитивно понятного взаимодействия.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Этап 3: Производство контента — материализация идеи</p>
+        <img src="https://s.fotora.ru/0d249d1fd1be996d.jpeg" class="left-img">
+        <h2>На этом этапе концепция обретает форму: создаются тексты, записываются аудио и видео, обрабатывается графика.</h2>
+        <h2>Все медиаэлементы верстаются и объединяются в единую структуру, готовую к технической сборке.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Этап 4: Программирование и сборка</p>
+        <img src="https://s.fotora.ru/1c7da179cac8fedd.jpeg" class="right-img">
+        <h2>На этом этапе разрозненные медиаэлементы объединяются в единый продукт.</h2>
+        <h2>Разработчики используют код для интеграции контента, создания анимаций и настройки логики взаимодействия.</h2>
+        <h2>Происходит сборка финальной версии, готовой к тестированию.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Этап 5: Гарантия качества — тестирование и отладка</p>
+        <img src="https://s.fotora.ru/a8e32fa83a5a8347.jpeg" class="right-img">
+        <h2>Проверка работоспособности на всех целевых устройствах и платформах.</h2>
+        <h2>Выявление и устранение технических ошибок.</h2>
+        <h2>Оценка удобства интерфейса через юзабилити-тесты для улучшения пользовательского опыта.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Этап 6: Публикация и дистрибуция</p>
+        <img src="https://s.fotora.ru/1d7be0954f2c88d0.jpeg" class="right-img">
+        <h2>Выбор платформы (веб, мобильные приложения) определяет дальнейшую судьбу проекта.</h2>
+        <h2>Проводится техническая оптимизация под целевое устройство, после чего следует запуск и обеспечение постоянной доступности для пользователей.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Командная работа: роли и распределение ответственности</p>
+        <img src="https://s.fotora.ru/cdbcd7e8f8d5031e.jpeg" class="left-img">
+        <h2>Успех мультимедиа-проекта зависит от слаженной работы команды.</h2>
+        <h2>Проектный менеджер отвечает за координацию и соблюдение сроков.</h2>
+        <h2>Дизайнер формирует визуальную часть и пользовательский опыт.</h2>
+        <h2>Разработчик обеспечивает техническую реализацию.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Инструментарий для создания: от идеи к реализации</p>
+        <img src="https://s.fotora.ru/34c4893f0f285c72.jpeg" class="right-img">
+        <h2>Для каждого этапа проекта используется специализированное ПО.</h2>
+        <h2>Графические редакторы, такие как Adobe Photoshop и Illustrator, создают визуал.</h2>
+        <h2>Видеоредакторы, включая Adobe Premiere Pro и After Effects, работают с анимацией.</h2>
+        <h2>Среды разработки Unity и Unreal Engine интегрируют компоненты.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Итоги: комплексный и итеративный процесс</p>
+        <img src="https://s.fotora.ru/36bedf7aae2a849a.jpeg" class="left-img">
+        <h2>Успех зависит от детального планирования и слаженной координации команды.</h2>
+        <h2>Качество каждого медиаэлемента напрямую влияет на восприятие всего проекта.</h2>
+        <h2>Процесс требует постоянных итераций и сбора обратной связи.</h2>
+    </div>
+
+    <div class="slide">
+        <p class="title">Спасибо за внимание</p>
+    </div>
+
+</body>
+</html>
